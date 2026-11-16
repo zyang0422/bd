@@ -12,14 +12,8 @@
   ],
   "sites": [
 	
-   {
-      "key": "Cg51",
-      "name": "\uD83D\uDD1E 51吃瓜 | 图密√",
-      "type": 3,
-      "api": "csp_Cg51",
-      "searchable": 1,
-      "filterable": 1
-    },
+{"key":"51吃瓜","name":"\uD83D\uDD1E51吃瓜","type":3,"api":"https://ghfast.top/https://raw.githubusercontent.com/zyang0422/bd/refs/heads/main/PY/51吃瓜.py","searchable":1,"changeable":1,"quickSearch":1,"filterable":1,"playerType":2},
+	  
 {"key":"007吃瓜","name":"\uD83D\uDD1E007吃瓜","type":3,"api":"https://ghfast.top/https://raw.githubusercontent.com/zyang0422/bd/refs/heads/main/PY/007%E5%90%83%E7%93%9C.py","searchable":1,"changeable":1,"quickSearch":1,"filterable":1,"playerType":2},
 
 {"key":"黄果剧场","name":"\uD83D\uDD1E 黄果剧场","type":3,"api":"https://ghfast.top/https://raw.githubusercontent.com/zyang0422/bd/refs/heads/main/PY/黄果剧场.py","searchable":1,"changeable":1,"quickSearch":1,"filterable":1,"playerType":2},
