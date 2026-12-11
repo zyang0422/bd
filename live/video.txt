@@ -499,7 +499,7 @@ GRTN教育频道,video://https://www.gdtv.cn/tvChannelDetail/104
 西双版纳综合,video://http://m.xsbnrtv.cn/cms-tv?column=100116
 怒江综合,video://https://www.nujiang.cn/html/video/tv/
 
-浙江频道频道,#genre#
+浙江频道,#genre#
 浙江卫视,video://https://www.cztv.com/liveTV/101
 浙江钱江,video://https://www.cztv.com/liveTV/102
 浙江经济生活,video://https://www.cztv.com/liveTV/103
@@ -524,7 +524,7 @@ GRTN教育频道,video://https://www.gdtv.cn/tvChannelDetail/104
 绍兴新闻综合,video://https://www.shaoxing.com.cn/app/tv/74
 绍兴文化影视,video://http://www.shaoxing.com.cn/app/tv/75
 
-黑龙江频道频道,#genre#
+黑龙江频道,#genre#
 黑龙江卫视,video://https://www.hljtv.com/live/folder418/
 黑龙江文体,video://https://www.hljtv.com/live/folder423/
 黑龙江影视,video://https://www.hljtv.com/live/folder425/
